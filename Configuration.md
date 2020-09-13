@@ -6,6 +6,9 @@ La variable `port`, qui est définie dans la catégorie General, permet ni plus 
 Car, oui, afin d'assurer l'optimisation du transport des packets, un serveur UDP est mis en place, plus rapide et adapté pour le vocal.
 Initialement, vous n'avez pas besoin d'y toucher, sauf si le port utilisé initialement est déjà utilisé par un autre logiciel sur votre machine.
 
+# ShowWhoSpeak
+La variable `showWhoSpeak`, qui est définie dans la catégorie General, permet de définir si oui ou non les micros au dessus de la tête du joueur quand il parle seront affichés. Par defaut définie sur false.
+
 # Le Voice Dispatcher
 Cette catégorie contenant plusieurs variables va vous permettre de customiser la manière dont la voix est répartie sur votre serveur.
 
