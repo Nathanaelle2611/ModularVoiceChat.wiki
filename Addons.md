@@ -34,6 +34,7 @@ Cet évènement est annulable.
 ### Variables
  - `EntityPlayer` **speaker**: Le joueur qui parle
  - `VoiceServer` **voiceServer**: Le serveur vocal sur lequel est diffusé la voix.
+ - `VoiceProperties` **voiceProperties**: Les propriétées que vous voulez appliquées au packet audio.
 
 ### Méthodes
  - `EntityPlayer` **dispatchTo**: Permet d'envoyer la voix en question au joueur donné.
@@ -73,3 +74,4 @@ L'évènement peut être annulé.
 ### Variables
  - `byte[]` **recordedSamples**: Les données audio qui vont être envoyées au serveur sous forme d'un tableau de byte.
  - `int` **volume**: Le volume (sur 100) auquel sera joué l'audio reçu.
+ - `VoiceProperties` **properties**: les propriétées assignées à l'audio lors du VoiceDispatchEvent.
