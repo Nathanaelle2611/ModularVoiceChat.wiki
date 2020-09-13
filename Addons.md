@@ -20,22 +20,45 @@ Cet event vous permet ni plus ni moins de modifier la distance à laquelle un jo
 
 ### Variables
  - `EntityPlayer` **speaker**: Le joueur qui parle
+ - `EntityPlayer` **hearer**: Le joueur qui va (selon la distance donnée) entendre (ou pas lol)
  - `int` **distance**: simplement la distance à laquelle le joueur peut être entendu.
+
 
 ***
 
+
+## VoiceDispatchEvent (Serveur)
+Cet event est appelé quand la voix d'un joueur est répartie entre tous les autres. Il va vous permettre d'envoyer la voix de ce dernier aux joueurs de votre choix. En annulant cet event, vous annulez la répartition par défaut, il faudra donc créer la votre via les différentes méthodes disponibles.
+Cet évènement est annulable.
+
+### Variables
+ - `EntityPlayer` **speaker**: Le joueur qui parle
+ - `VoiceServer` **voiceServer**: Le serveur vocal sur lequel est diffusé la voix.
+
+### Méthodes
+ - `EntityPlayer` **dispatchTo**: Permet d'envoyer la voix en question au joueur donné.
+ - `EntityPlayer, int` **dispatchTo**: Permet d'envoyer la voix en question au joueur donné, avec un volume (sur 100) donné.
+ - `EntityPlayer, int, VoiceProperties` **dispatchTo**: Permet d'envoyer la voix en question au joueur donné, ave un volume (sur 100) donné, et une VoiceProperties (voir explication plus bas) custom.
+
+ - `void` **dispatchToAll**: Permet d'envoyer la voix à tous les joueurs.
+ - `int` **dispatchToAll**: Permet d'envoyer la voix à tous les joueurs, avec un volume (sur 100) donné.
+ - `int, VoiceProperties` **dispatchToAll**: Permet d'envoyer la voix à tous les joueurs, avec un volume (sur 100) donné, et une VoiceProperties (voir explication plus bas) custom.
+
 ## StartVoiceRecordEvent (Client)
 Cet event est appelé juste avant que le joueur ne commence à parler.
+L'évènement ne peut pas être annulé.
 
 ***
 
 ## StopVoiceRecordEvent (Client)
 Cet event est appelé juste après que le joueur ai cessé de parler.
+L'évènement ne peut pas être annulé.
 
 ***
 
 ## VoiceRecordEvent (Client)
 Cet event est appelé juste avant qu'un packet audio soit envoyé au serveur. Vous pouvez l'utiliser pour appliquer des modifications à l'audio. (Cela nécessite des connaissances en manipulation d'audio.)
+L'évènement peut être annulé.
 
 ### Variables
  - `byte[]` **recordedSamples**: Les données audio qui vont être envoyées au serveur sous forme d'un tableau de byte.
@@ -45,6 +68,7 @@ Cet event est appelé juste avant qu'un packet audio soit envoyé au serveur. Vo
 ## VoicePlayEvent
 Cet event est appelé juste avant que la voix d'un joueur soit lue. Vous pouvez l'utiliser pour appliquer des modifications à l'audio. (Cela nécessite des connaissances en manipulation d'audio.)
 Vous pouvez aussi modifier le volume auquel l'audio sera joué.
+L'évènement peut être annulé.
 
 ### Variables
  - `byte[]` **recordedSamples**: Les données audio qui vont être envoyées au serveur sous forme d'un tableau de byte.
