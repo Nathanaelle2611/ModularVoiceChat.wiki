@@ -31,6 +31,9 @@ Cet event vous permet ni plus ni moins de modifier la distance à laquelle un jo
 Cet event est appelé quand la voix d'un joueur est répartie entre tous les autres. Il va vous permettre d'envoyer la voix de ce dernier aux joueurs de votre choix. En annulant cet event, vous annulez la répartition par défaut, il faudra donc créer la votre via les différentes méthodes disponibles.
 Cet évènement est annulable.
 
+Il est très déconseillé d'annuler cet évent au risque de rendre votre addon incompatible avec beaucoup d'autres.
+Ne l'annulez que si vous souhaitez refaire entièrement le dispatch des voix.
+
 ### Variables
  - `EntityPlayer` **speaker**: Le joueur qui parle
  - `VoiceServer` **voiceServer**: Le serveur vocal sur lequel est diffusé la voix.
