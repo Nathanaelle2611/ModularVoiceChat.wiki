@@ -75,3 +75,14 @@ L'évènement peut être annulé.
  - `byte[]` **recordedSamples**: Les données audio qui vont être envoyées au serveur sous forme d'un tableau de byte.
  - `int` **volume**: Le volume (sur 100) auquel sera joué l'audio reçu.
  - `VoiceProperties` **properties**: les propriétées assignées à l'audio lors du VoiceDispatchEvent.
+
+# VoiceProperties
+Cet objet qui est envoyé en accompagnement de chaque audio du serveur au client, permet via le VoiceDispatchEvent de définir des propriétées qui pourront être lues dans le VoicePlayEvent, permettant ainsi d'appliquer des modifications en conséquence.
+
+VoiceProperties peut contenir des booleans, ainsi que des entiers.
+
+## Créer une VoiceProperties
+Vous pouvez créer un objet VoiceProperties grâce à `VoiceProperties.builder().with("keyInt", 1).with("keyBoolean", true).build();`
+
+## Modifier une VoiceProperties
+Vous pouvez aussi éditer un objet VoiceProperties grâce au diverses options contenues dans la classe.
