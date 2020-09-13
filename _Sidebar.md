@@ -1,1 +1,2 @@
-# Utilisation
+### Utilisation
+[Configuration](https://github.com/Nathanael2611/ModularVoiceChat/wiki/Configuration)
