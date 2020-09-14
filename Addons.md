@@ -14,8 +14,8 @@ repositories{
     }
 }
 dependencies {
-    compile 'simpledatabasemanager:simpledatabasemanager:VERSION'
-    //For example: compile 'simpledatabasemanager:ModularVoiceChat:BETA:1.2'
+    compile 'modularvoicechat:ModularVoiceChat:VERSION'
+    //For example: compile 'modularvoicechat:ModularVoiceChat:BETA:1.2'
     // replace "-" by ":"
     // Remplacez les "-" par des ":", par exemple ModularVoiceChat-BETA-1.2 devient ModularVoiceChat:BETA:1.2
 
