@@ -23,6 +23,14 @@ Cet event vous permet ni plus ni moins de modifier la distance à laquelle un jo
  - `EntityPlayer` **hearer**: Le joueur qui va (selon la distance donnée) entendre (ou pas lol)
  - `int` **distance**: simplement la distance à laquelle le joueur peut être entendu.
 
+***
+
+## HearDistanceEvent (Serveur)
+Grâce à cet event, qui est appelé lors du lancement du serveur vocal, vous pouvez définir un IVoiceDispatcher custom. Prenez exemple sur les classes `DistanceBasedVoiceDispatcher` et `GlobalVoiceDispatcher`. 
+
+### Variables
+ - `VoiceServer` **server**: Le serveur qui se lance
+ - `IVoiceDispatcher` **dispatcher**: Le voicedispatcher
 
 ***
 
