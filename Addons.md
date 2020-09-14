@@ -4,6 +4,23 @@ Il est en effet possible, et très simple de développer des addons pour Modular
 Un addon ModularVoiceChat est avant-tout un mod Forge à part entière. En effet, vous intéragirez avec le mod, et le vocal via des events!
 Il est donc nécessaire d'être un minimum expérimenté dans la création de mods, et familiarisé avec le système d'evènement de forge.
 
+# Ajout du mod à sa workspace
+Pour ce faire, il va vous falloir éditer votre build.gradle afin d'y ajouter les éléments suivants:
+```groovy
+repositories{
+    maven{
+        name = "CurseForge"
+        url = "https://minecraft.curseforge.com/api/maven/"
+    }
+}
+dependencies {
+    compile 'simpledatabasemanager:simpledatabasemanager:VERSION'
+    //For example: compile 'simpledatabasemanager:ModularVoiceChat:BETA:1.2'
+    // replace "-" by ":"
+    // Remplacez les "-" par des ":", par exemple ModularVoiceChat-BETA-1.2 devient ModularVoiceChat:BETA:1.2
+
+}
+```
 
 ***
 
