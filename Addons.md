@@ -25,7 +25,7 @@ Cet event vous permet ni plus ni moins de modifier la distance à laquelle un jo
 
 ***
 
-## HearDistanceEvent (Serveur)
+## VoiceServerStartEvent (Serveur)
 Grâce à cet event, qui est appelé lors du lancement du serveur vocal, vous pouvez définir un IVoiceDispatcher custom. Prenez exemple sur les classes `DistanceBasedVoiceDispatcher` et `GlobalVoiceDispatcher`. 
 
 ### Variables
